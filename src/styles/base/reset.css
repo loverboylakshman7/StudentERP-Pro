@@ -1,0 +1,81 @@
+/* ==========================================================
+   StudentERP-Pro Reset Styles
+========================================================== */
+
+/* Box Sizing */
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+/* Remove Default Margin & Padding */
+
+* {
+    margin: 0;
+    padding: 0;
+}
+
+/* Smooth Scrolling */
+
+html {
+    scroll-behavior: smooth;
+}
+
+/* Better Body Defaults */
+
+body {
+    min-height: 100vh;
+    text-rendering: optimizeLegibility;
+    -webkit-font-smoothing: antialiased;
+}
+
+/* Images */
+
+img,
+picture,
+video,
+canvas,
+svg {
+    display: block;
+    max-width: 100%;
+}
+
+/* Form Elements */
+
+input,
+button,
+textarea,
+select {
+    font: inherit;
+}
+
+/* Buttons */
+
+button {
+    cursor: pointer;
+    border: none;
+    background: none;
+}
+
+/* Links */
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+/* Lists */
+
+ul,
+ol {
+    list-style: none;
+}
+
+/* Tables */
+
+table {
+    border-collapse: collapse;
+    border-spacing: 0;
+}

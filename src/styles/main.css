@@ -1,0 +1,42 @@
+/* ==========================================================
+   StudentERP-Pro Main Stylesheet
+   Version: 1.0
+========================================================== */
+
+/* =========================
+   Base
+========================= */
+
+@import url("./base/variables.css");
+@import url("./base/reset.css");
+@import url("./base/typography.css");
+
+/* =========================
+   Layouts
+========================= */
+
+/* Layout CSS imports will go here */
+
+/* =========================
+   Components
+========================= */
+
+/* Component CSS imports will go here */
+
+/* =========================
+   Pages
+========================= */
+
+/* Page CSS imports will go here */
+
+/* =========================
+   Themes
+========================= */
+
+/* Theme CSS imports will go here */
+
+/* =========================
+   Utilities
+========================= */
+
+/* Utility CSS imports will go here */
